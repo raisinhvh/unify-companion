@@ -1,0 +1,1 @@
+import{p as m}from"./index-C0_c5_kc.js";import{v as p}from"./App-CMKIUQX8.js";import{m as r}from"./catalog-Bo6wb8iX.js";function i(o,t){p(o,{beside:t}),r(o),m({type:"selectSession",sessionId:o})}export{i as o};

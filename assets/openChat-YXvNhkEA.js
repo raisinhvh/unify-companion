@@ -1,1 +1,0 @@
-import{p as m}from"./index-Ch4Sruke.js";import{v as p}from"./App-Cy4ULAB5.js";import{m as r}from"./catalog-CcGT1ytF.js";function i(o,t){p(o,{beside:t}),r(o),m({type:"selectSession",sessionId:o})}export{i as o};
